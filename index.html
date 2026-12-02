@@ -13,19 +13,20 @@
       <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 22c-1.4 0-7.8-8.6-8.6-13.1C2.8 5.2 6.9 2 12 2s9.2 3.2 8.6 6.9C19.8 13.4 13.4 22 12 22z"/></svg>
       Palheta
     </div>
-    <div class="tools">
-      <button class="btn" id="tunerBtn">Afinador</button>
-      <button class="btn" id="chordsBtn">Acordes</button>
-    </div>
     <div class="song-picker">
       <select id="songSelect" aria-label="Música"></select>
-      <label class="btn">
+      <select id="trackSelect" aria-label="Faixa"></select>
+    </div>
+    <div class="tools" role="toolbar" aria-label="Músicas e ferramentas">
+      <label class="btn ghost">
         Abrir arquivo
         <input type="file" id="fileInput" accept=".gp,.gp3,.gp4,.gp5,.gpx,.gp7,.xml,.musicxml,.mxl,.atex,.txt" hidden>
       </label>
-      <button class="btn" id="libraryBtn">Minhas músicas</button>
-      <button class="btn" id="findTabBtn">Procurar tab</button>
-      <select id="trackSelect" aria-label="Faixa"></select>
+      <button class="btn ghost" id="libraryBtn">Minhas músicas</button>
+      <button class="btn ghost" id="findTabBtn">Procurar tab</button>
+      <span class="divider" aria-hidden="true"></span>
+      <button class="btn ghost" id="tunerBtn">Afinador</button>
+      <button class="btn ghost" id="chordsBtn">Acordes</button>
     </div>
     <span class="streak" id="streakChip" title="Dias seguidos com pelo menos 1 minuto de prática"></span>
   </header>
